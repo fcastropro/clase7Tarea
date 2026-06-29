@@ -1,0 +1,41 @@
+.factura {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  border: 1px solid #e5e7eb;
+}
+
+.factura h2 {
+  color: #0b111e;
+  letter-spacing: 2px;
+}
+
+.totales {
+  max-width: 320px;
+  font-size: 1.05rem;
+}
+
+.total {
+  border-top: 2px solid #0b111e;
+  margin-top: 8px;
+  padding-top: 8px;
+  font-size: 1.25rem;
+}
+
+@media print {
+  app-header,
+  app-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .factura {
+    box-shadow: none !important;
+    border: none;
+    padding: 0;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+}
